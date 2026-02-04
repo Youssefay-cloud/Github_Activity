@@ -33,7 +33,7 @@ public class GithubActivity {
         try{
             // Send the request and get the response
             HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
-           
+            
             // Check if the response status code is 200 (OK)
             if(response.statusCode() == 200){
                 parseJson(response.body());
