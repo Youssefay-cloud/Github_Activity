@@ -12,3 +12,6 @@ NOTE: I didn't use maven so I downloaded the Jackson manually as a .jar files an
 and then I have run the files with the Main Method
 using : javac -cp ".;../lib/*" GithubActivity.java for compiling
         java -cp ".;../lib/*" GithubActivity <username> for running
+
+
+https://roadmap.sh/projects/github-user-activity
