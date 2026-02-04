@@ -1,18 +1,14 @@
-## Getting Started
+Project: GitHub User Activity.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+I have used Three main functions 
+    1. Networking 
+    2. Json parsing useing the Jackson library 
+    3. Command Line Argument
 
-## Folder Structure
+I Made a function jsonParsing and all the other functionality in the Main Method 
+yes, it doesn't follow the OOP concepts but it works and it can be imporved a lot
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+NOTE: I didn't use maven so I downloaded the Jackson manually as a .jar files and referenced them
+and then I have run the files with the Main Method
+using : javac -cp ".;../lib/*" GithubActivity.java for compiling
+        java -cp ".;../lib/*" GithubActivity <username> for running
